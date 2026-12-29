@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="widht=device-width, onotial-scale=1.0">
+    <title>Para ti ❤️</title>
+    <!-- Fuentes romanticas desde Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Contenedor para corazones flotando de fondo -->
+    <div id="corazones-fondo"></div>
+
+    <!-- PANTALLA 1: EL SOBRE CERRADO -->
+    <section id="pantalla-sobre" class="pantalla-activa">
+        <div class="sobre" id="btn-abrir-sobre">
+            <div class="solapa"></div>
+            <div class="cuerpo-sobre">
+                <div class="sello-corazon">❤️</div>
+                <p class="texto-sobre">Para la persona más especial...</p>
+                <span class="indicacion">(Toca el corazón para abrir)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PANTALLA 2: LA CARTA ABIERTA (Oculta al inicio) -->
+    <main id="pantalla-carta" class="oculto">
+        <article class="hoja-carta">
+            <header class="encabezado-carta">
+                <span class="fecha">Para ti, hoy y siempre</span>
+                <h1>Mi amor ❤️</h1>
+            </header>
+
+            <!-- 👇 AQUÍ VA EL CÓDIGO NUEVO 👇 -->
+            <iframe data-testid="embed-iframe" style="border-radius:12px"
+                src="https://open.spotify.com/embed/track/4jjFjbqCTkaN1mGb0BMYl2?utm_source=generator&si=04ed0a4d6ab549b2"
+                width="100%" height="152" frameBorder="0" allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
+            </iframe>
+
+            <p id="texto-carta" class="cuerpo-texto"></p>
+
+            <!-- Galería de fotos estilo Polaroid -->
+            <section class="galeria-polaroid">
+                <figure class="polaroid rotar-izq">
+                    <img src="foto1.jfif" alt="Recuerdo 1">
+                    <figcaption>Nuestro comienzo ✨</figcaption>
+                </figure>
+
+                <figure class="polaroid rotar-der">
+                    <img src="foto2.jfif" alt="Recuerdo 2">
+                    <figcaption>Mis momentos favoritos ❤️</figcaption>
+                </figure>
+
+                <figure class="polaroid rotar-izq">
+                    <img src="foto3.jfif" alt="Recuerdo 3">
+                    <figcaption>Por muchos más juntos 🥰</figcaption>
+                </figure>
+
+                <figure class="polaroid rotar-der">
+                    <img src="foto4.jfif" alt="Recuerdo 4">
+                    <figcaption>Eres lo mejor de mi vida 💖</figcaption>
+                </figure>
+            </section>
+
+            <footer class="firma">
+                <p>Con todo mi amor,</p>
+                <h2>Dayr ❤️</h2>
+            </footer>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
